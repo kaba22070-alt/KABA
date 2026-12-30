@@ -2,9 +2,9 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>MK Marketing — Boutique</title>
+<meta name="theme-color" content="#101827"><title>MK Marketplace 1.0 — Boutique</title>
 <style>
-:root{--ink:#111827;--muted:#64748b;--line:#e5e7eb;--bg:#f6f7fb;--brand:#f59e0b;--dark:#101827;--white:#fff}
+:root{--ink:#111827;--muted:#64748b;--line:#e5e7eb;--bg:#f6f7fb;--brand:#168bd5;--dark:#073b70;--white:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
 header{background:var(--dark);color:white;position:sticky;top:0;z-index:5;box-shadow:0 5px 24px #0f172a22}
 .top{max-width:1200px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:18px}.logo{font-size:25px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--brand)}.tag{color:#cbd5e1;font-size:12px}.search{flex:1;display:flex;background:#fff;border-radius:12px;overflow:hidden}.search input{border:0;padding:12px 14px;flex:1;min-width:0;outline:0}.search button{border:0;background:var(--brand);padding:0 18px;font-weight:800;cursor:pointer}.headbtn{border:1px solid #ffffff44;color:white;background:transparent;padding:10px 13px;border-radius:10px;cursor:pointer;white-space:nowrap}
@@ -17,14 +17,14 @@ footer{margin-top:50px;background:var(--dark);color:#cbd5e1;padding:28px 20px;te
 @media(max-width:420px){main{padding:0 12px}.grid{gap:10px}.photo{height:145px}.info{padding:10px}.name{font-size:13px}.price{font-size:17px}.top{padding:12px}.headbtn{padding:8px}}
 </style></head>
 <body>
-<header><div class="top"><div><div class="logo">MK<span>.</span></div><div class="tag">MARKETING · BOUTIQUE</div></div><div class="search"><input id="search" placeholder="Rechercher un produit…"><button onclick="render()">Rechercher</button></div><button class="headbtn" onclick="openCart()">🛒 Panier <b id="cartCount">0</b></button></div><nav><a href="#catalogue">Tous les produits</a><a href="#catalogue" onclick="setCat('Vêtements')">Vêtements</a><a href="#catalogue" onclick="setCat('Chaussures')">Chaussures</a><a href="#catalogue" onclick="setCat('Sport')">Sport</a><a href="#catalogue" onclick="setCat('Accessoires')">Accessoires</a></nav></header>
+<header><div class="top"><div><div class="logo"><span style="display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;margin-right:7px;color:white;background:radial-gradient(circle at 30% 25%,#8be2ff,#1686d5 48%,#063c83 82%);box-shadow:inset -4px -5px 9px #001d5080">◎</span>MK<span>.</span></div><div class="tag">MARKETPLACE · AFRIQUE & MONDE</div></div><div class="search"><input id="search" placeholder="Rechercher un produit…"><button onclick="render()">Rechercher</button></div><button class="headbtn" onclick="openCart()">🛒 Panier <b id="cartCount">0</b></button></div><nav><a href="#catalogue">Tous les produits</a><a href="#catalogue" onclick="setCat('Vêtements')">Vêtements</a><a href="#catalogue" onclick="setCat('Chaussures')">Chaussures</a><a href="#catalogue" onclick="setCat('Sport')">Sport</a><a href="#catalogue" onclick="setCat('Accessoires')">Accessoires</a></nav></header>
 <main><div class="benefits"><div class="benefit">🚚 Informations de livraison affichées avant commande</div><div class="benefit">🔒 Parcours client simple et clair</div><div class="benefit">💬 Assistance et informations vendeur</div></div>
-<section class="hero"><div><h1>Bienvenue chez MK Marketing</h1><p>Découvrez les articles, comparez les options et préparez votre panier.</p></div><div class="pill">Prix en dinars tunisiens · TND</div></section>
+<section class="hero"><div><h1>Bienvenue sur MK Marketplace</h1><p>Découvrez les articles, comparez les options et préparez votre panier.</p></div><div class="pill">Prix en dinars tunisiens · TND</div></section>
 <div class="sectionhead" id="catalogue"><div><h2>Nos produits</h2><p>Choisissez un article pour consulter sa fiche détaillée.</p></div></div>
 <div class="filters"><button class="filter active" onclick="setCat('Tous',this)">Tout</button><button class="filter" onclick="setCat('Vêtements',this)">Vêtements</button><button class="filter" onclick="setCat('Chaussures',this)">Chaussures</button><button class="filter" onclick="setCat('Sport',this)">Sport</button><button class="filter" onclick="setCat('Accessoires',this)">Accessoires</button></div>
 <div class="grid" id="products"></div>
-<div class="notice">Version de présentation MK Marketing 1.0 : les articles et prix affichés ci-dessous sont des exemples modifiables. Les commandes sont conservées uniquement dans ce navigateur. Aucun paiement réel ni compte client sécurisé n'est activé pour le moment.</div>
-</main><footer><b>MK Marketing</b><br>Votre boutique en ligne · Tunisie<br><span>© 2026 MK Marketing</span></footer>
+<div class="notice">Version de présentation MK Marketplace 1.0 : les articles et prix affichés ci-dessous sont des exemples modifiables. Les commandes sont conservées uniquement dans ce navigateur. Aucun paiement réel ni compte client sécurisé n'est activé pour le moment.</div>
+</main><footer><b>MK Marketplace</b><br>Votre boutique en ligne · Tunisie<br><span>© 2026 MK Marketing</span></footer>
 <div class="modalback" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">✕</button><div id="modalBody"></div></div></div>
 <script>
 const demo=[
