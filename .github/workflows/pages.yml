@@ -1,4 +1,4 @@
-name: Deploy MK Marketing to GitHub Pages
+name: Deploy MK Marketplace to GitHub Pages
 on:
   push:
     branches: [main]
